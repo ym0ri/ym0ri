@@ -4,10 +4,10 @@
 interests = {
               research: ['stellar-evolution',
                           'stellar-pulsation',
-                          'time-series-analysis',],
+                          'time-series-analysis', ...],
               learning_now: ['gaussian-process-regression',
                               'asteroseismology',
-                              'julia-lang',],
+                              'julia-lang', ...],
             }
 ```
 
